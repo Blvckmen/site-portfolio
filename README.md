@@ -1,5 +1,7 @@
 # Site: a portfolio for builders and trades
 
+**[Try it live](https://blvckmen.github.io/site-portfolio/)**, on a phone or a computer.
+
 A free website for people who build things. As visitors scroll, a house goes up in front of them: string lines, slab, brick by brick, roof timbers, slates, glass, garden, and finally the lights coming on at dusk. Huge words stand behind the building, with the roof passing in front of them.
 
 ![A brick and larch house at dusk with the word Home standing behind the roof](images/preview.jpg)
